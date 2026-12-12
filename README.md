@@ -1,56 +1,83 @@
-# Movie-Ticket-Booking-System
-A Movie Ticket Booking System built with Python (Tkinter) and MongoDB to perform CRUD operations. This project provides a colorful, responsive GUI for managing movie ticket bookings in an easy and efficient way.
+# 🎬 Movie Ticket Booking System
 
-#Features
+A desktop **Movie Ticket Booking System** built with **Python (Tkinter)** and **MongoDB** to perform complete CRUD (Create, Read, Update, Delete) operations. This application provides a colorful, responsive graphical user interface for managing movie ticket reservations quickly and efficiently.
 
-1.Add New Bookings – Enter movie, customer, and seat details
+---
 
-2.Update Bookings – Modify existing records seamlessly
+## ✨ Features
 
-3.Delete Bookings – Remove unwanted records
+* **➕ Add New Bookings:** Enter movie title, customer name, and seat details to create a new reservation.
+* **✏️ Update Bookings:** Modify existing ticket records seamlessly from the interface.
+* **🗑️ Delete Bookings:** Remove unwanted or canceled bookings with a single click.
+* **📋 View All Bookings:** Display all stored ticket records cleanly in a structured table view.
+* **🎨 Colorful & Responsive UI:** Adapts smoothly to fullscreen and different window sizes with a clean, user-friendly layout.
 
-4.View All Bookings – Display all stored tickets in a table format
+---
 
-5.Colorful & Responsive UI – Adapts to fullscreen with a clean look
+## 🛠️ Tech Stack
 
+| Component | Technology |
+| :--- | :--- |
+| **Programming Language** | Python 3 |
+| **GUI Framework** | Tkinter (Standard Python GUI library) |
+| **Database** | MongoDB |
+| **Database Driver** | PyMongo |
 
-#Tech Stack
+---
 
-1.Programming Language: Python
+## 🚀 Getting Started
 
-2.GUI Framework: Tkinter
+### Prerequisites
 
-3.Database: MongoDB
+* **Python 3.x** installed on your system
+* **MongoDB Community Server** installed and running locally
 
-4.Driver: PyMongo
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/UndefineBehaviour/Movie-Ticket-Booking-System.git
+cd Movie-Ticket-Booking-System
+```
 
-#Install dependencies
+### 2. Install Dependencies
 
-1.pip install pymongo
+Install the required `pymongo` driver using `pip`:
 
-2.Start MongoDB server -
-Make sure MongoDB is installed and running locally (mongodb://localhost:27017/).
+```bash
+pip install pymongo
+```
 
+### 3. Start the MongoDB Server
 
-#Run the project
+Ensure your local MongoDB instance is up and running on the default port:
 
+```text
+mongodb://localhost:27017/
+```
+
+### 4. Run the Application
+
+Launch the GUI application by running:
+
+```bash
 python MongoDBGUI.py
+```
 
+---
 
-#How It Works
+## ⚙️ How It Works
 
-1.Open the application
+1. **Launch** the application (`MongoDBGUI.py`).
+2. **Enter** the movie, customer, and seat details into the booking form.
+3. **Select** an action (**Add**, **Update**, **Delete**, or **View**) to manage records.
+4. **Sync** automatically with the local MongoDB database for persistent storage and instant retrieval.
 
-2.Enter movie booking details in the form
+---
 
-3.Click Add, Update, Delete, or View as needed
+## 📸 Screenshots
 
-4.Data is stored and retrieved from the MongoDB database
-
-
-#Screenshots
-
+### Main Booking Interface
 <img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/b3eb2e5b-09e2-4217-8294-b37df69304b5" />
 
+### Bookings Table & Management View
 <img width="1918" height="816" alt="Image" src="https://github.com/user-attachments/assets/6179061e-74f9-471f-bf35-f2bc032b298a" />
